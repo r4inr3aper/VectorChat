@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment files (do not commit secrets)
+.env
+.env.*
+server/.env
+server/.env.*
+client/.env
+client/.env.*
+
+# Next.js
+client/.next/
+client/out/
+client/.vercel/
+client/.turbo/
+
+# IDE/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Uploads (keep directory tracked via .gitkeep)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Misc
+tmp/
+.cache/
